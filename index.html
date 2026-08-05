@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" />
+    <title>3D Platformer V1</title>
+  </head>
+  <body>
+    <div id="instructions">
+      <h1 id="project-title">Ken's 3D Platformer V1</h1>
+      <p id="instructions-header">Instructions:</p>
+      <p id="press-z-to-close-instructions">(Press Z to close instructions)</p>
+      <div id="instructions-main-body">
+        <p id="instruction-p-element">Use WASD to move around.</p>
+        <p id="instruction-p-element">
+          Click the screen to control the camera with your mouse, or use the
+          arrow keys to control the camera.
+        </p>
+        <p id="instruction-p-element">
+          If you use the mouse to control your camera, press E to regain your
+          mouse.
+        </p>
+        <p id="instruction-p-element">
+          Press 1 to change to 1st person POV, and press 3 to change to 3rd
+          person POV.
+        </p>
+        <p id="instruction-p-element">
+          There is an options panel on the left where you can change your FOV,
+          turning speed (how fast you turn the camera when using arrow keys),
+          mouse sensitivity, and the camera distance from the player when
+          viewing in 3rd person mode.
+        </p>
+        <p id="instruction-p-element">
+          There is also an info panel below the options where you can see
+          information like your current position, as well as the camera's
+          current position and orientation.
+        </p>
+        <p id="instruction-p-element">
+          Press C to show/hide the options and info panels.
+        </p>
+        <p id="instruction-p-element">
+          The yellow orb revolving around the player is a light source.
+        </p>
+        <p id="instruction-p-element">
+          If the options and info panels are cut off at the bottom, zoom the
+          page out and refresh.
+        </p>
+        <p id="instruction-p-element">
+          There are still some visual bugs for sure, but this is version 1. I
+          might implement more complicated 3d rendering techniques in version 2,
+          fixing some of these issues. But for now, this is good enough.
+        </p>
+        <p id="instruction-p-element">
+          This took me a little over a month to create, which includes all the
+          time spent learning the math and the computer graphics processes, but
+          it was very worth it in the end!
+        </p>
+      </div>
+      <p id="project-date">August 5th, 2026</p>
+    </div>
+    <div id="options-and-info">
+      <div id="options">
+        <p id="options-title">Options</p>
+        <div class="display-option">
+          <label for="fov-slider" id="fov-slider-value">FOV ():</label>
+          <br />
+          <label for="fov-slider"><b>30</b></label>
+          <input id="fov-slider" type="range" min="30" max="120" />
+          <label for="fov-slider"><b>120</b></label>
+        </div>
+
+        <div class="display-option">
+          <label for="turning-speed-slider" id="turning-speed-slider-value"
+            >Turning Speed ():</label
+          >
+          <br />
+          <label for="turning-speed-slider"><b>0.02</b></label>
+          <input
+            id="turning-speed-slider"
+            type="range"
+            min="0.02"
+            max="5"
+            step="0.01"
+          />
+          <label for="turning-speed-slider"><b>5</b></label>
+        </div>
+
+        <div class="display-option">
+          <label
+            for="mouse-sensitivity-slider"
+            id="mouse-sensitivity-slider-value"
+            >Mouse Sensitivity:</label
+          >
+          <br />
+          <label for="mouse-sensitivity-slider"><b>5</b></label>
+          <input
+            id="mouse-sensitivity-slider"
+            type="range"
+            min="5"
+            max="100"
+            step="0.01"
+          />
+          <label for="mouse-sensitivity-slider"><b>100</b></label>
+        </div>
+
+        <div class="display-option">
+          <label
+            for="cam-distance-from-player-slider"
+            id="cam-distance-from-player-slider-value"
+            >Camera Distance From Player in 3rd person:</label
+          >
+          <br />
+          <label for="cam-distance-from-player-slider"><b>20</b></label>
+          <input
+            id="cam-distance-from-player-slider"
+            type="range"
+            min="20"
+            max="500"
+            step="1"
+          />
+          <label for="cam-distance-from-player-slider"><b>500</b></label>
+        </div>
+      </div>
+
+      <div id="info">
+        <p id="info-title">Info</p>
+        <p id="camera-position-info"></p>
+        <p id="camera-pitch-info"></p>
+        <p id="camera-yaw-info"></p>
+
+        <p id="player-position-info"></p>
+      </div>
+
+      <p>
+        <b><i>Press C to hide</i></b>
+      </p>
+    </div>
+    <canvas id="display"></canvas>
+    <script type="module" src="helpers.js"></script>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

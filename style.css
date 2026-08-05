@@ -1,0 +1,72 @@
+body {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+#project-title {
+  font-family: sans-serif;
+}
+#instructions-header {
+  font-weight: bold;
+  font-size: 25px;
+  margin: 0;
+}
+#press-z-to-close-instructions {
+  margin: 0 0 10px 0;
+  font-style: italic;
+}
+#instructions-main-body {
+  width: 75vw;
+}
+#instructions {
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+  background-color: rgb(255, 237, 216);
+  border-radius: 10px;
+  border: 10px solid black;
+  padding: 15px;
+  font-family: sans-serif;
+  font-size: 15px;
+}
+#instruction-p-element {
+  margin: 5px;
+}
+#project-date {
+  font-size: 15px;
+  font-style: italic;
+  text-decoration: underline;
+  align-self: flex-end;
+}
+.display-option {
+  margin: 10px;
+}
+#options-and-info {
+  position: fixed;
+  background-color: white;
+  padding: 15px;
+  margin: 20px;
+  align-self: flex-start;
+}
+#options-title,
+#info-title {
+  font-weight: bold;
+  text-decoration: underline;
+  margin: 0 0 20px 0;
+}
+#options,
+#info {
+  padding: 15px;
+}
+#display {
+  background-color: black;
+  position: fixed;
+  z-index: -1;
+}
+.hidden {
+  display: none;
+}
