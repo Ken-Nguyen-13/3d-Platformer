@@ -1,0 +1,21 @@
+{
+  "name": "3d_platformer_v1",
+  "version": "1.0.0",
+  "description": "Ken's 3d platformer",
+  "homepage": "https://github.com/Ken-Nguyen-13/3d-Platformer#readme",
+  "bugs": {
+    "url": "https://github.com/Ken-Nguyen-13/3d-Platformer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ken-Nguyen-13/3d-Platformer.git"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
