@@ -776,7 +776,8 @@ const findDepthOrdersOfLightSources = function (lightedTriangles) {
     remainingLightSources.forEach((ls) => {
       if (
         !ls.depthOrderedYet &&
-        getVectorLength(ls.camSpacePos) > getVectorLength(triangle.centroid)
+        getVectorLength(ls.camSpacePos) >
+          Math.max(...triangle.verticies.map((v) => getVectorLength(v)))
       ) {
         finalRenderedObjects.push(ls);
         ls.depthOrderedYet = true;
